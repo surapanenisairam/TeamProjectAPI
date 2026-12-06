@@ -47,6 +47,32 @@ namespace TeamProjectAPI.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("BreakfastFoods");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Calories = 350,
+                            Cuisine = "American",
+                            Name = "Pancakes",
+                            Rating = 5
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Calories = 160,
+                            Cuisine = "Indian",
+                            Name = "Idli",
+                            Rating = 4
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Calories = 450,
+                            Cuisine = "Mexican",
+                            Name = "Breakfast Burrito",
+                            Rating = 5
+                        });
                 });
 
             modelBuilder.Entity("TeamProjectApi.Models.Hobby", b =>
@@ -74,6 +100,56 @@ namespace TeamProjectAPI.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Hobbies");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Category = "Indoor",
+                            HoursPerWeek = 8,
+                            Name = "Gaming",
+                            YearStarted = 2012
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Category = "Indoor",
+                            HoursPerWeek = 4,
+                            Name = "Cooking",
+                            YearStarted = 2020
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Category = "Outdoor",
+                            HoursPerWeek = 3,
+                            Name = "Running",
+                            YearStarted = 2021
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Category = "Sport",
+                            HoursPerWeek = 5,
+                            Name = "Cricket",
+                            YearStarted = 2010
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Category = "Indoor",
+                            HoursPerWeek = 2,
+                            Name = "Reading",
+                            YearStarted = 2015
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Category = "Creative",
+                            HoursPerWeek = 1,
+                            Name = "Photography",
+                            YearStarted = 2022
+                        });
                 });
 
             modelBuilder.Entity("TeamProjectApi.Models.Movie", b =>
@@ -101,6 +177,32 @@ namespace TeamProjectAPI.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Movies");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Genre = "Sci-Fi",
+                            Rating = 9,
+                            ReleaseYear = 2010,
+                            Title = "Inception"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Genre = "Action",
+                            Rating = 9,
+                            ReleaseYear = 2008,
+                            Title = "The Dark Knight"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Genre = "Sci-Fi",
+                            Rating = 9,
+                            ReleaseYear = 2014,
+                            Title = "Interstellar"
+                        });
                 });
 
             modelBuilder.Entity("TeamProjectApi.Models.TeamMember", b =>
@@ -129,6 +231,16 @@ namespace TeamProjectAPI.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("TeamMembers");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            BirthDate = new DateTime(2004, 12, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Information Technology",
+                            FullName = "Sai Ram Surapaneni",
+                            YearInProgram = "Junior"
+                        });
                 });
 #pragma warning restore 612, 618
         }
